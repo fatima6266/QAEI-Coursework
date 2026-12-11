@@ -1,0 +1,43 @@
+Basic Method - Jet A1
+
+Annual Fuel Burn = 1.24e+07 kg/year
+Annual NOx Emissions = 1.07e+05 kg/year
+Annual CO2 Emissions = 3.93e+07 kg/year
+Annual nvPM number Emissions = 1.48e+22 particles/year
+Global ozone change (Tg) = 6.47e-04
+Annual PM2.5 mortalities = 0.65 deaths/year
+Annual ozone mortalities = 0.64 deaths/year
+Total Annual worldwide mortalities = 1.30 deaths/year
+Climate Impact of CO2 = 3.93e+04 tCO2e/year
+Climate Impact of NOx = 3.71e+03 tCO2e/year
+Contrail Climate Impact = 1.89e+05 tCO2e
+fraction of flights producing a net cooling contrail = 9.59 (%)
+fraction of flights producing a net warming contrail = 90.14 (%)
+Cost of ozone = 1.10e+07 USD/year
+Cost of PM = 1.11e+07 USD/year
+Contrail Cost = 4.26e+07 USD/year
+CO2 cost = 8.87e+06 USD/year
+NOx cost = 8.38e+05 USD/year
+Total Environmental Cost = 7.44e+07 USD/year
+
+Basic Method - SAF
+
+Annual SAF fuel burn 1.24e+07 kg/year
+Annual SAF CO2 Emissions 3.93e+07 kg/year
+Annual SAF NOx Emissions 1.01e+05 kg/year
+Annual SAF nvPM Number Emissions 7.39e+21 particle/year
+Global ozone change with SAF (Tg) = 6.15e-04
+Annual ozone mortalities SAF = 0.61 deaths/year
+Annual PM2.5 mortalities SAF = 0.62 deaths/year
+Total Annual worldwide mortalities SAF = 1.23 deaths/year
+Climate Impact of CO2 from SAF = 3.93e+04 tCO2e/year
+Climate Impact of NOx from SAF = 3.52e+03 tCO2e/year
+SAF Contrail Climate Impact = 1.04e+05 tCO2e
+fraction of flights producing a net cooling contrail = 9.59 (%)
+fraction of flights producing a net warming contrail = 90.14 (%)
+Cost of ozone SAF = 1.04e+07 USD/year
+Cost of PM SAF = 1.06e+07 USD/year
+CO2 cost SAF = 8.87e+06 USD/year
+NOx cost SAF = 7.96e+05 USD/year
+SAF Contrail Cost = 2.35e+07 USD/year
+Total Environmental Cost due to SAF = 5.42e+07 USD/year
