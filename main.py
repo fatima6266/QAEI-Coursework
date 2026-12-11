@@ -874,7 +874,6 @@ with open("Results_Advanced/numerical.dat", "w") as file:
     print("Advanced Annual SAF NOx Emissions", f"{Advanced_Annual_SAF_NOx:.2e}", "kg/year", file=file)
     print("Advacned Annual SAF nvPM Number Emissions", f"{Advanced_Annual_SAF_nvPM_number:.2e}", "particles/year", file=file)
     print("Advanced Global ozone change SAF (Tg) =", f"{Advanced_scaled_SAF_ozone_burden:.2e}", file=file)
-    print("Annual ozone mortalities Advanced Method =", f"{Advanced_o3_mortalities:.2f}", "deaths/year", file=file)
     print("Annual ozone mortalities due to SAF Advanced Method =", f"{Advanced_SAF_o3_mortalities:.2f}", "deaths/year", file=file)
     print("Annual PM2.5 mortalities due to SAF Advanced Method =", f"{Advanced_SAF_PM_mortalities:.2f}", "deaths/year", file=file)
     print("Total Annual worldwide mortalities SAF Advanced Method =", f"{Advanced_SAF_o3_mortalities+Advanced_SAF_PM_mortalities:.2f}", "deaths/year", file=file)
